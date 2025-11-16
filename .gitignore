@@ -1,0 +1,27 @@
+# Python venv
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code settings
+.vscode/
+
+# Datasets
+*.csv
+image/
+diabetic-retinopathy-dataset/
+
+# Model files
+*.h5
+*.pkl
+*.sav
+
+# Large generated images
+*.png
+
+# System files
+.DS_Store
+Thumbs.db

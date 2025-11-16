@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Disease Prediction - Health Prediction System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="prediction.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">HealthPredict</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="datasets.html">Datasets</a></li>
+            <li><a href="visualization.html">Visualization</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="prediction-container">
+        <h1>Heart Disease Risk Prediction</h1>
+        
+        <div class="prediction-content">
+            <div class="prediction-info">
+                <h2>About This Test</h2>
+                <p>This prediction model assesses your risk of heart disease based on various cardiac health parameters. Please provide accurate information for the most reliable results.</p>
+                
+                <div class="accuracy-info">
+                    <h3>Model Performance</h3>
+                    <div class="accuracy-metric">
+                        <span class="metric-label">Accuracy:</span>
+                        <span class="metric-value">86.7%</span>
+                    </div>
+                </div>
+            </div>
+
+            <form id="heartPredictionForm" class="prediction-form">
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" min="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">Gender</label>
+                    <select id="gender" name="gender" required>
+                        <option value="">Select gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="chestPain">Chest Pain Type</label>
+                    <select id="chestPain" name="chestPain" required>
+                        <option value="">Select type</option>
+                        <option value="typical">Typical Angina</option>
+                        <option value="atypical">Atypical Angina</option>
+                        <option value="nonanginal">Non-anginal Pain</option>
+                        <option value="asymptomatic">Asymptomatic</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="restingBP">Resting Blood Pressure (mm Hg)</label>
+                    <input type="number" id="restingBP" name="restingBP" min="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="cholesterol">Cholesterol (mg/dl)</label>
+                    <input type="number" id="cholesterol" name="cholesterol" min="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="fastingBS">Fasting Blood Sugar > 120 mg/dl</label>
+                    <select id="fastingBS" name="fastingBS" required>
+                        <option value="">Select option</option>
+                        <option value="true">Yes</option>
+                        <option value="false">No</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="restingECG">Resting ECG Results</label>
+                    <select id="restingECG" name="restingECG" required>
+                        <option value="">Select result</option>
+                        <option value="normal">Normal</option>
+                        <option value="stt">ST-T Wave Abnormality</option>
+                        <option value="lvh">Left Ventricular Hypertrophy</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="maxHR">Maximum Heart Rate</label>
+                    <input type="number" id="maxHR" name="maxHR" min="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="exerciseAngina">Exercise-Induced Angina</label>
+                    <select id="exerciseAngina" name="exerciseAngina" required>
+                        <option value="">Select option</option>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="predict-btn">Predict</button>
+            </form>
+
+            <div id="predictionResult" class="prediction-result" style="display: none;">
+                <h3>Prediction Result</h3>
+                <div class="result-content">
+                    <div class="result-icon"></div>
+                    <p class="result-text"></p>
+                    <p class="result-probability"></p>
+                    <div class="risk-factors">
+                        <h4>Key Risk Factors</h4>
+                        <ul id="riskFactorsList"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sarthak Srivastav. All rights reserved.</p>
+    </footer>
+
+    <script src="heart-prediction.js"></script>
+</body>
+</html>
